@@ -1,2 +1,2 @@
 def greet(name):
-    return f"Welcomeoooo {name}!"
+    return f"Heyoooo {name}!"
